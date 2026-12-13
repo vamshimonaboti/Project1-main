@@ -4,7 +4,7 @@ You can open and run the **Agentic Flow notebook** directly in Google Colab.
 
 Click the badge below:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/adil-998/Project1/blob/main/agents.ipynb)
+
 
 This will launch the notebook in **Google Colab**, where you can explore the agent workflow, run the code, and interact with the system.
 
@@ -282,7 +282,7 @@ Always consult a **qualified doctor or healthcare professional** for medical con
 ---
 
 # 👨‍💻 Author
-Mohammed Adil Ahmed Shareef
+Vamshi
 Built using:
 
 * LangChain

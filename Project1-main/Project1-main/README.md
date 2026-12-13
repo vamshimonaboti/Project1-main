@@ -9,7 +9,6 @@ Click the badge below:
 This will launch the notebook in **Google Colab**, where you can explore the agent workflow, run the code, and interact with the system.
 
 Notebook link:
-https://colab.research.google.com/github/adil-998/Project1/blob/main/agents.ipynb
 
 
 # 🧠 AI Multi-Tool Assistant (Medical + Insurance)
